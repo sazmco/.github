@@ -10,7 +10,7 @@
 
 SazM fixes WordPress, WooCommerce and PHP sites at a fixed price agreed before work starts: an emergency fix ($99, delivered within 48 hours) for a site that is down, a critical error, a broken checkout or an unpatched PHP vulnerability; a speed fix ($199) with before and after measurements; and a WordPress care plan ($49/month) with tested weekly updates, daily backups, security patching and uptime checks. Clients with a backlog continue on a monthly development plan ($999/month, one task at a time, 24–48 hour delivery per task). Everything happens in writing, no meetings.
 
-SazM is run by Saravana Bhava, a senior full-stack developer with 20+ years of production experience (2006 – present). Before SazM, Saravana spent over 14 years as lead developer for US agency Weismann Web, whose CEO credits him with 1,000+ projects for 300+ clients.
+SazM is run by Saravana Bhava, a senior full-stack developer with 20+ years of production experience (since Oct 2006). Before SazM, Saravana spent over 14 years as lead developer for US agency Weismann Web, whose CEO credits him with 1,000+ projects for 300+ clients.
 
 [Website (sazm.in)](https://sazm.in) • [Emergency Fix ($99)](https://sazm.in/checkout/emergency) • [Speed Fix ($199)](https://sazm.in/checkout/speed) • [WordPress Care ($49/mo)](https://sazm.in/checkout/care) • [Free Speed Audit](https://sazm.in/audit) • [Portfolio (100+ Projects)](https://sazm.in/projects) • [Technical Articles](https://sazm.in/articles)
 
