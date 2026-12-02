@@ -1,18 +1,18 @@
 <p align="center">
   <a href="https://sazm.in">
-    <img src="https://sazm.in/og-image.png" alt="SazM — Fixed-price website fixes by a 20-year senior developer" width="100%" />
+    <img src="https://sazm.in/og-image.png" alt="SazM — AI Agents, Modern Web &amp; Fixed-Price Website Fixes" width="100%" />
   </a>
 </p>
 
-# SazM | Fixed-Price Website Fixes, AI Agents & Senior Web Engineering
+# SazM | AI Agents, Modern Web & Fixed-Price Website Fixes
 
-**Fixed-price WordPress, PHP, e-commerce & AI agent fixes: emergency fix $99 in 48h, speed fix $199, website care $49/mo. 20+ years in production. No meetings.**
+**AI agents, modern web apps & fixed-price website fixes: emergency fix $99 in 48h, speed fix $199, Website Care Plan $49/mo. 20+ years in production. No meetings.**
 
-SazM fixes WordPress, WooCommerce, PHP, e-commerce, AI integrations, and modern web applications at a fixed price agreed before work starts: an emergency fix ($99, delivered within 48 hours) for a site that is down, a critical error, a broken checkout, a failing AI/LLM integration, or an unpatched vulnerability; a speed fix ($199) with before-and-after measurements; and a website care plan ($49/month) with tested weekly updates, daily backups, security patching, and uptime checks. Clients with an ongoing backlog continue on a monthly development plan ($999/month, one active task at a time, 24–48 hour delivery per task, pause or cancel anytime). Everything happens in writing — no calls or meetings.
+SazM builds and fixes AI agents, modern web applications (React, Next.js, TypeScript, Node.js, Python), and WordPress, WooCommerce, PHP, and e-commerce sites at a fixed price agreed before work starts: an emergency fix ($99, delivered within 48 hours) for a failing AI/LLM integration, a site that is down, a critical error, a broken checkout, or an unpatched vulnerability; a speed fix ($199) with before-and-after measurements; and a **Website Care Plan** ($49/month) with tested weekly updates, daily backups, security patching, and uptime checks. Clients with an ongoing backlog continue on a monthly development plan ($999/month, one active task at a time, 24–48 hour delivery per task, pause or cancel anytime). Everything happens in writing — no calls or meetings.
 
-SazM is run by **Saravana Bhava**, a senior full-stack and AI agent engineer with 20+ years of production experience (since Oct 2006) and 100+ projects in the portfolio. Before founding SazM in January 2026, Saravana spent over 14 years as lead developer for US agency Weismann Web, whose CEO credits him with 1,000+ projects for 300+ clients.
+SazM is run by **Saravana Bhava**, a senior full-stack and AI agent engineer with 20+ years in production (since Oct 2006) and 100+ projects in the portfolio. Before founding SazM in January 2026, Saravana spent over 14 years as lead developer for US agency Weismann Web, whose CEO credits him with 1,000+ projects for 300+ clients.
 
-[Website (sazm.in)](https://sazm.in) • [Emergency Fix ($99)](https://sazm.in/checkout/emergency) • [Speed Fix ($199)](https://sazm.in/checkout/speed) • [Website Care ($49/mo)](https://sazm.in/checkout/care) • [AI Integration & Agents](https://sazm.in/ai-integration-services) • [Free Speed Audit](https://sazm.in/audit) • [Portfolio (100+ Projects)](https://sazm.in/projects) • [Technical Articles](https://sazm.in/articles)
+[Website (sazm.in)](https://sazm.in) • [AI Integration & Agents](https://sazm.in/ai-integration-services) • [Emergency Fix ($99)](https://sazm.in/checkout/emergency) • [Speed Fix ($199)](https://sazm.in/checkout/speed) • [Website Care Plan ($49/mo)](https://sazm.in/checkout/care) • [Free Speed Audit](https://sazm.in/audit) • [Portfolio (100+ Projects)](https://sazm.in/projects) • [Technical Articles](https://sazm.in/articles)
 
 ---
 
@@ -30,13 +30,13 @@ Every task follows a predictable progression from written intake to verified pro
 
 ### 🛠 Core Services & Stack
 
+* **AI Agents & Integrations ($99+):** Build AI agents, agentic workflows, RAG pipelines, and OpenAI, Anthropic Claude, Google Gemini, or Cloudflare Workers AI features on your site or app — or fix broken AI integrations, streaming failures, 429 rate limits, and MCP servers for $99 fixed.
 * **Emergency Fixes ($99):** Site down, 500 fatal errors, broken checkout, white screen of death, malware cleanup, or unpatched PHP/WordPress vulnerability patched within 48 hours.
-* **AI Agents & Integrations ($99+):** Add AI agents, agentic workflows, RAG pipelines, and OpenAI, Anthropic Claude, Google Gemini, or Cloudflare Workers AI features to your existing site or app — or fix broken AI integrations, streaming failures, 429 rate limits, and MCP servers for $99 fixed.
 * **Speed Fixes ($199):** Core Web Vitals remediation, TTFB optimization, database query indexing, asset optimization, and Cloudflare Edge caching with before-and-after proof.
-* **Website Care ($49/mo):** Tested weekly core/plugin updates, daily off-site backups, CVE security patching, and automated uptime checks.
+* **Website Care Plan ($49/mo):** Tested weekly updates, daily off-site backups, CVE security patching, and automated uptime checks for WordPress, Laravel, or modern web apps.
 * **Monthly Development Plan ($999/mo):** One active task at a time, 24–48 hour turnaround per task, sequential backlog execution, pause or cancel anytime.
 
-**Production Stack:** PHP 8, Laravel, CodeIgniter, WordPress, WooCommerce, Shopify, Magento 2, OpenCart, TypeScript, React, Next.js, Astro, Node.js, Python, Flask, MySQL, PostgreSQL, pgvector, Supabase, Redis, Cloudflare Workers & Workers AI, OpenAI, Anthropic Claude, Google Gemini, AI Agents, and Model Context Protocol (MCP).
+**Production Stack:** AI Agents, Model Context Protocol (MCP), OpenAI, Anthropic Claude, Google Gemini, Cloudflare Workers & Workers AI, TypeScript, React, Next.js, Astro, Node.js, Python, Flask, PostgreSQL, pgvector, Supabase, Redis, PHP 8, Laravel, CodeIgniter, WordPress, WooCommerce, Shopify, Magento 2, OpenCart, and MySQL.
 
 ---
 
@@ -52,7 +52,7 @@ Every task follows a predictable progression from written intake to verified pro
 
 | Model | Deliverables & SLA | Pricing |
 | :--- | :--- | :--- |
-| **Emergency Fix** | Crash recovery, fatal errors, checkout repair, AI/API fixes, security patching · 48h delivery | $99 one-time fixed price |
+| **Emergency Fix** | AI/API fixes, crash recovery, fatal errors, checkout repair, security patching · 48h delivery | $99 one-time fixed price |
 | **Speed Fix** | Core Web Vitals, TTFB tuning, database indexing, edge caching · Before & after metrics | $199 one-time fixed price |
 | **Website Care Plan** | Tested weekly updates, daily automated backups, uptime checks, CVE patches | $49/month ongoing maintenance |
 | **Monthly Development Plan** | 1 active task at a time, 24–48h delivery per task, pause or cancel anytime | $999/month ongoing development |
