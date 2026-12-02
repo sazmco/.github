@@ -70,6 +70,7 @@ Every task follows a predictable progression from written intake to verified pro
 * **X / Twitter:** [@sazmco](https://x.com/sazmco) · [@saravana_bhava_](https://x.com/saravana_bhava_)
 * **YouTube:** [@sazmco](https://www.youtube.com/@sazmco)
 * **Bluesky:** [sazmco.bsky.social](https://bsky.app/profile/sazmco.bsky.social)
+* **Mastodon:** [@sazm@mastodon.social](https://mastodon.social/@sazm)
 * **npm:** [npmjs.com/~sazm](https://www.npmjs.com/~sazm)
 * **WordPress.org:** [profiles.wordpress.org/sazmwsid](https://profiles.wordpress.org/sazmwsid/)
 * **Clutch:** [clutch.co/profile/sazm](https://clutch.co/profile/sazm)
