@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sazm.in">
-    <img src="https://sazm.in/og-image.png" alt="SazM — AI Agents, Modern Web &amp; Fixed-Price Website Fixes" width="100%" />
+    <img src="https://sazm.in/og-image.png?v=20261202" alt="SazM — AI Agents, Modern Web &amp; Fixed-Price Website Fixes" width="100%" />
   </a>
 </p>
 
