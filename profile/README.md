@@ -71,6 +71,7 @@ Every task follows a predictable progression from written intake to verified pro
 * **YouTube:** [@sazmco](https://www.youtube.com/@sazmco)
 * **Bluesky:** [sazmco.bsky.social](https://bsky.app/profile/sazmco.bsky.social)
 * **Mastodon:** [@sazm@mastodon.social](https://mastodon.social/@sazm)
+* **Discord:** [sazmco](https://discord.com/users/1415691019529224272)
 * **npm:** [npmjs.com/~sazm](https://www.npmjs.com/~sazm)
 * **WordPress.org:** [profiles.wordpress.org/sazmwsid](https://profiles.wordpress.org/sazmwsid/)
 * **Clutch:** [clutch.co/profile/sazm](https://clutch.co/profile/sazm)
