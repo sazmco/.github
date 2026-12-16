@@ -76,3 +76,5 @@ Every task follows a predictable progression from written intake to verified pro
 * **WordPress.org:** [profiles.wordpress.org/sazmwsid](https://profiles.wordpress.org/sazmwsid/)
 * **Clutch:** [clutch.co/profile/sazm](https://clutch.co/profile/sazm)
 * **Trustpilot:** [trustpilot.com/review/sazm.in](https://www.trustpilot.com/review/sazm.in)
+
+- **Award:** [TechBehemoths Awards 2026 Winner (India)](https://techbehemoths.com/awards-2026/certificates/01a27b33-b7fa-73e2-b5cd-09708ec7ac2c) — Web Development, Custom Software Development, E-Commerce Development
